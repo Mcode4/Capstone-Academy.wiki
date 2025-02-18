@@ -35,7 +35,7 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to a page displaying the landing page.
       * So that I can easily log out to keep my information secure.
 
 ## Courses
@@ -43,16 +43,16 @@
 * As an unregistered and unauthorized user, I want to be able to view available content before signing up
 
 
-* As a registered and unauthorized user, I want to be able to create courses and interact with other course, such as review, and view their contents
+* As a registered and authorized user, I want to be able to create courses and interact with other course, such as review, and view their contents
 
 ## Reviews
 
 * As an unregistered and unauthorized user, I want to be able to read review from other users on courses
 
-* As a registered and unauthorized user, I want to be able to create, edit, and delete my review for a course I've used
+* As a registered and authorized user, I want to be able to create, edit, and delete my review for a course I've used
 
 ## Notifications
 
 * As an unregistered and unauthorized user, I don't want to be notified by the site or any activity on it
 
-* As a registered and unauthorized user, I want to be able to see notifications on my courses and comments directed at me
+* As a registered and authorized user, I want to be able to see notifications on my courses and comments directed at me
